@@ -14,6 +14,9 @@
      evtest
      vscode
      btop
+     pcmanfm
+     godot_4
+     libresprite
      upower
      gh
      usbutils
